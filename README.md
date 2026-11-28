@@ -9,8 +9,8 @@ browser (no app, no account) and their pairings, prompts and timer update live.
 > **This is a showcase copy.** The app is built on a private shared toolkit (`src/core/`: buttons and
 > theme, the live-session engine, join codes and QR codes, round robin, teacher sign-in, classes) that
 > isn't published here, so this repository shows the Talk Rounds code but doesn't build on its own.
-> Try the live app instead: the solo demo runs a whole session in your browser. [LIVE LINK: to add once
-> talkrounds.app points at the app]
+> Try the live app instead at **[talkrounds.app](https://talkrounds.app)**: the solo demo runs a whole
+> session in your browser.
 
 ## In real use
 
