@@ -12,6 +12,33 @@ browser (no app, no account) and their pairings, prompts and timer update live.
 > Try the live app instead: the solo demo runs a whole session in your browser. [LIVE LINK: to add once
 > talkrounds.app points at the app]
 
+## In real use
+
+Talk Rounds is in use at a top UK English language school, by several teachers with more than 30
+students across classes from A1 to B1. The teacher runs it from a phone or iPad at the front of the room, and the
+students use their own phones in the browser, with nothing to install and no accounts.
+
+## Why it exists
+
+Speaking practice in a language class works best when everyone talks at once, to a new partner, about
+something they can actually answer at their level. Doing that by hand is fiddly. The teacher has to
+work out who pairs with whom so nobody repeats a partner, deal with an odd number, keep the time, and
+find prompts that suit an A1 student and a B2 student in the same room. In practice, the same students
+end up talking to each other and the quieter ones say very little.
+
+Talk Rounds handles the logistics so the teacher can listen and help:
+
+- **Everyone talks to everyone.** Round-robin pairing rotates partners each round, with a group of
+  three when the number is odd, so no pair repeats until everyone has met.
+- **Prompts at each student's level.** Questions come in six CEFR levels and eight themes, and each
+  student gets their own question each round, so partners don't simply repeat each other's answers.
+- **Both partners talk.** In *Take turns* mode one student asks, with follow-up prompts like "Why?" on
+  their phone, while the other talks. At half time the phones say *Swap!*
+- **No time lost moving around.** Each phone shows only "Find Dara". The round starts by itself once
+  every pair has tapped "We found each other!", and the teacher can see which pairs are still looking.
+- **Something to finish on.** Word games (Hot Seat, Explain It) use the same join code, and class
+  leaderboards add up speaking and game points over the week.
+
 ## What it does
 
 1. **The teacher starts a session** and chooses the level (A1–C2), a theme, the round length and
@@ -94,7 +121,10 @@ plus one real phone is enough to show a whole session. No real student data is u
 
 ## Status and roadmap
 
-**Status: working prototype.** It is being tried out in real classes and runs as a web app.
+**Status: in real use.** It runs as a web app and is used by several teachers and 30+ students at
+a top UK English language school. It is still being developed, shaped by what happens in those
+classes. A load test with 50 pretend phones in one session ran with
+no errors and changes reaching every phone in about 0.3 seconds.
 
 Built: everything listed under Features.
 
